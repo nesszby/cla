@@ -1,0 +1,152 @@
+#EXTM3U x-tvg-url="https://11.112114.xyz/pp.xml"
+#EXTINF:-1 tvg-id="NHK综合台" tvg-name="NHK综合台 HD" tvg-logo="https://11.112114.xyz/logo/NHK综合台 HD.png" group-title="日本综合",NHK综合台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd01
+#EXTINF:-1 tvg-id="NHK教育台" tvg-name="NHK教育台 HD" tvg-logo="https://11.112114.xyz/logo/NHK教育台 HD.png" group-title="日本综合",NHK教育台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd02
+#EXTINF:-1 tvg-id="日本电视台" tvg-name="日本电视台 HD" tvg-logo="https://11.112114.xyz/logo/日本电视台 HD.png" group-title="日本综合",日本电视台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd03
+#EXTINF:-1 tvg-id="TBS电视台" tvg-name="TBS电视台 HD" tvg-logo="https://11.112114.xyz/logo/TBS电视台 HD.png" group-title="日本综合",TBS电视台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd04
+#EXTINF:-1 tvg-id="富士电视台" tvg-name="富士电视台 HD" tvg-logo="https://11.112114.xyz/logo/富士电视台 HD.png" group-title="日本综合",富士电视台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd05
+#EXTINF:-1 tvg-id="朝日电视台" tvg-name="朝日电视台 HD" tvg-logo="https://11.112114.xyz/logo/朝日电视台 HD.png" group-title="日本综合",朝日电视台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd06
+#EXTINF:-1 tvg-id="东京电视台" tvg-name="东京电视台 HD" tvg-logo="https://11.112114.xyz/logo/东京电视台 HD.png" group-title="日本综合",东京电视台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd07
+#EXTINF:-1 tvg-id="东京MX1台" tvg-name="东京MX1台 HD" tvg-logo="https://11.112114.xyz/logo/东京MX1台 HD.png" group-title="日本综合",东京MX1台 HD
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd08
+#EXTINF:-1 tvg-id="NHK综合台" tvg-name="NHK综合台" tvg-logo="https://11.112114.xyz/logo/NHK综合台.png" group-title="日本综合",NHK综合台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd01
+#EXTINF:-1 tvg-id="NHK教育台" tvg-name="NHK教育台" tvg-logo="https://11.112114.xyz/logo/NHK教育台.png" group-title="日本综合",NHK教育台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd02
+#EXTINF:-1 tvg-id="日本电视台" tvg-name="日本电视台" tvg-logo="https://11.112114.xyz/logo/日本电视台.png" group-title="日本综合",日本电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd03
+#EXTINF:-1 tvg-id="TBS电视台" tvg-name="TBS电视台" tvg-logo="https://11.112114.xyz/logo/TBS电视台.png" group-title="日本综合",TBS电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd04
+#EXTINF:-1 tvg-id="富士电视台" tvg-name="富士电视台" tvg-logo="https://11.112114.xyz/logo/富士电视台.png" group-title="日本综合",富士电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd05
+#EXTINF:-1 tvg-id="朝日电视台" tvg-name="朝日电视台" tvg-logo="https://11.112114.xyz/logo/朝日电视台.png" group-title="日本综合",朝日电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd06
+#EXTINF:-1 tvg-id="东京电视台" tvg-name="东京电视台" tvg-logo="https://11.112114.xyz/logo/东京电视台.png" group-title="日本综合",东京电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd07
+#EXTINF:-1 tvg-id="东京MX1台" tvg-name="东京MX1台" tvg-logo="https://11.112114.xyz/logo/东京MX1台.png" group-title="日本综合",东京MX1台
+https://ri.shinori.my.id/pxx.php?shk_cid=gd08
+#EXTINF:-1 tvg-id="NHK综合台 大阪" tvg-name="NHK综合台 大阪" tvg-logo="https://11.112114.xyz/logo/NHK综合台 大阪.png" group-title="日本综合",NHK综合台 大阪
+https://ri.shinori.my.id/pxx.php?shk_cid=gx06
+#EXTINF:-1 tvg-id="每日放送" tvg-name="每日放送" tvg-logo="https://11.112114.xyz/logo/每日放送.png" group-title="日本综合",每日放送
+https://ri.shinori.my.id/pxx.php?shk_cid=gx01
+#EXTINF:-1 tvg-id="朝日放送" tvg-name="朝日放送" tvg-logo="https://11.112114.xyz/logo/朝日放送.png" group-title="日本综合",朝日放送
+https://ri.shinori.my.id/pxx.php?shk_cid=gx02
+#EXTINF:-1 tvg-id="关西电视台" tvg-name="关西电视台" tvg-logo="https://11.112114.xyz/logo/关西电视台.png" group-title="日本综合",关西电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gx03
+#EXTINF:-1 tvg-id="读卖电视台" tvg-name="读卖电视台" tvg-logo="https://11.112114.xyz/logo/读卖电视台.png" group-title="日本综合",读卖电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gx04
+#EXTINF:-1 tvg-id="大阪电视台" tvg-name="大阪电视台" tvg-logo="https://11.112114.xyz/logo/大阪电视台.png" group-title="日本综合",大阪电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gx05
+#EXTINF:-1 tvg-id="太阳电视台" tvg-name="太阳电视台" tvg-logo="https://11.112114.xyz/logo/太阳电视台.png" group-title="日本综合",太阳电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=gx07
+#EXTINF:-1 tvg-id="NHK卫星台" tvg-name="NHK卫星台" tvg-logo="https://11.112114.xyz/logo/NHK卫星台.png" group-title="日本综合",NHK卫星台
+https://ri.shinori.my.id/pxx.php?shk_cid=bs11
+#EXTINF:-1 tvg-id="BS日本电视台" tvg-name="BS日本电视台" tvg-logo="https://11.112114.xyz/logo/BS日本电视台.png" group-title="日本综合",BS日本电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=bs02
+#EXTINF:-1 tvg-id="BS朝日" tvg-name="BS朝日" tvg-logo="https://11.112114.xyz/logo/BS朝日.png" group-title="日本综合",BS朝日
+https://ri.shinori.my.id/pxx.php?shk_cid=bs03
+#EXTINF:-1 tvg-id="BS TBS" tvg-name="BS TBS" tvg-logo="https://11.112114.xyz/logo/BS TBS.png" group-title="日本综合",BS TBS
+https://ri.shinori.my.id/pxx.php?shk_cid=bs04
+#EXTINF:-1 tvg-id="BS东京电视台" tvg-name="BS东京电视台" tvg-logo="https://11.112114.xyz/logo/BS东京电视台.png" group-title="日本综合",BS东京电视台
+https://ri.shinori.my.id/pxx.php?shk_cid=bs05
+#EXTINF:-1 tvg-id="BS富士" tvg-name="BS富士" tvg-logo="https://11.112114.xyz/logo/BS富士.png" group-title="日本综合",BS富士
+https://ri.shinori.my.id/pxx.php?shk_cid=bs06
+#EXTINF:-1 tvg-id="NHK BS" tvg-name="NHK BS4K" tvg-logo="https://11.112114.xyz/logo/NHK BS4K.png" group-title="日本综合",NHK BS4K
+https://ri.shinori.my.id/pxx.php?shk_cid=bs01
+#EXTINF:-1 tvg-id="WOWOW Prime" tvg-name="WOWOW Prime" tvg-logo="https://11.112114.xyz/logo/WOWOW Prime.png" group-title="日本综合",WOWOW Prime
+https://ri.shinori.my.id/pxx.php?shk_cid=bs12
+#EXTINF:-1 tvg-id="WOWOW影院" tvg-name="WOWOW影院" tvg-logo="https://11.112114.xyz/logo/WOWOW影院.png" group-title="日本综合",WOWOW影院
+https://ri.shinori.my.id/pxx.php?shk_cid=bs07
+#EXTINF:-1 tvg-id="WOWOW直播" tvg-name="WOWOW直播" tvg-logo="https://11.112114.xyz/logo/WOWOW直播.png" group-title="日本综合",WOWOW直播
+https://ri.shinori.my.id/pxx.php?shk_cid=bs20
+#EXTINF:-1 tvg-id="BS 10星空频道" tvg-name="BS 10星空频道" tvg-logo="https://11.112114.xyz/logo/BS 10星空频道.png" group-title="日本综合",BS 10星空频道
+https://ri.shinori.my.id/pxx.php?shk_cid=bs08
+#EXTINF:-1 tvg-id="J体育1" tvg-name="J体育1" tvg-logo="https://11.112114.xyz/logo/J体育1.png" group-title="日本综合",J体育1
+https://ri.shinori.my.id/pxx.php?shk_cid=bs18
+#EXTINF:-1 tvg-id="J体育2" tvg-name="J体育2" tvg-logo="https://11.112114.xyz/logo/J体育2.png" group-title="日本综合",J体育2
+https://ri.shinori.my.id/pxx.php?shk_cid=bs19
+#EXTINF:-1 tvg-id="J体育3" tvg-name="J体育3" tvg-logo="https://11.112114.xyz/logo/J体育3.png" group-title="日本综合",J体育3
+https://ri.shinori.my.id/pxx.php?shk_cid=bs21
+#EXTINF:-1 tvg-id="J体育4" tvg-name="J体育4" tvg-logo="https://11.112114.xyz/logo/J体育4.png" group-title="日本综合",J体育4
+https://ri.shinori.my.id/pxx.php?shk_cid=bs22
+#EXTINF:-1 tvg-id="绿色频道" tvg-name="绿色频道" tvg-logo="https://11.112114.xyz/logo/绿色频道.png" group-title="日本综合",绿色频道
+https://ri.shinori.my.id/pxx.php?shk_cid=bs14
+#EXTINF:-1 tvg-id="Animax" tvg-name="Animax" tvg-logo="https://11.112114.xyz/logo/Animax.png" group-title="日本综合",Animax
+https://ri.shinori.my.id/pxx.php?shk_cid=bs15
+#EXTINF:-1 tvg-id="日本电影专门频道" tvg-name="日本电影专门频道" tvg-logo="https://11.112114.xyz/logo/日本电影专门频道.png" group-title="日本综合",日本电影专门频道
+https://ri.shinori.my.id/pxx.php?shk_cid=bs23
+#EXTINF:-1 tvg-id="Sky A" tvg-name="Sky A" tvg-logo="https://11.112114.xyz/logo/Sky A.png" group-title="日本综合",Sky A
+https://ri.shinori.my.id/pxx.php?shk_cid=cs01
+#EXTINF:-1 tvg-id="钓鱼视觉" tvg-name="钓鱼视觉" tvg-logo="https://11.112114.xyz/logo/钓鱼视觉.png" group-title="日本综合",钓鱼视觉
+https://ri.shinori.my.id/pxx.php?shk_cid=bs25
+#EXTINF:-1 tvg-id="迪士尼频道" tvg-name="迪士尼频道" tvg-logo="https://11.112114.xyz/logo/迪士尼频道.png" group-title="日本综合",迪士尼频道
+https://ri.shinori.my.id/pxx.php?shk_cid=bs24
+#EXTINF:-1 tvg-id="JCOM卫星" tvg-name="JCOM卫星" tvg-logo="https://11.112114.xyz/logo/JCOM卫星.png" group-title="日本综合",JCOM卫星
+https://ri.shinori.my.id/pxx.php?shk_cid=bs31
+#EXTINF:-1 tvg-id="时代剧专门频道" tvg-name="时代剧专门频道" tvg-logo="https://11.112114.xyz/logo/时代剧专门频道.png" group-title="日本综合",时代剧专门频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs04
+#EXTINF:-1 tvg-id="东映频道" tvg-name="东映频道" tvg-logo="https://11.112114.xyz/logo/东映频道.png" group-title="日本综合",东映频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs27
+#EXTINF:-1 tvg-id="卫星剧场" tvg-name="卫星剧场" tvg-logo="https://11.112114.xyz/logo/卫星剧场.png" group-title="日本综合",卫星剧场
+https://ri.shinori.my.id/pxx.php?shk_cid=cs22
+#EXTINF:-1 tvg-id="家庭剧场" tvg-name="家庭剧场" tvg-logo="https://11.112114.xyz/logo/家庭剧场.png" group-title="日本综合",家庭剧场
+https://ri.shinori.my.id/pxx.php?shk_cid=cs20
+#EXTINF:-1 tvg-id="Movie Plus" tvg-name="Movie Plus" tvg-logo="https://11.112114.xyz/logo/Movie Plus.png" group-title="日本综合",Movie Plus
+https://ri.shinori.my.id/pxx.php?shk_cid=cs14
+#EXTINF:-1 tvg-id="家庭剧频道" tvg-name="家庭剧频道" tvg-logo="https://11.112114.xyz/logo/家庭剧频道.png" group-title="日本综合",家庭剧频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs05
+#EXTINF:-1 tvg-id="旅行频道" tvg-name="旅行频道" tvg-logo="https://11.112114.xyz/logo/旅行频道.png" group-title="日本综合",旅行频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs12
+#EXTINF:-1 tvg-id="富士电视台Next" tvg-name="富士电视台Next" tvg-logo="https://11.112114.xyz/logo/富士电视台Next.png" group-title="日本综合",富士电视台Next
+https://ri.shinori.my.id/pxx.php?shk_cid=cs26
+#EXTINF:-1 tvg-id="Sky A" tvg-name="Sky A" tvg-logo="https://11.112114.xyz/logo/Sky A.png" group-title="日本综合",Sky A
+https://ri.shinori.my.id/pxx.php?shk_cid=cs01
+#EXTINF:-1 tvg-id="GAORA体育" tvg-name="GAORA体育" tvg-logo="https://11.112114.xyz/logo/GAORA体育.png" group-title="日本综合",GAORA体育
+https://ri.shinori.my.id/pxx.php?shk_cid=cs17
+#EXTINF:-1 tvg-id="高尔夫网络" tvg-name="高尔夫网络" tvg-logo="https://11.112114.xyz/logo/高尔夫网络.png" group-title="日本综合",高尔夫网络
+https://ri.shinori.my.id/pxx.php?shk_cid=cs03
+#EXTINF:-1 tvg-id="日视G+" tvg-name="日视G+" tvg-logo="https://11.112114.xyz/logo/日视G+.png" group-title="日本综合",日视G+
+https://ri.shinori.my.id/pxx.php?shk_cid=cs02
+#EXTINF:-1 tvg-id="Mondo TV" tvg-name="Mondo TV" tvg-logo="https://11.112114.xyz/logo/Mondo TV.png" group-title="日本综合",Mondo TV
+https://ri.shinori.my.id/pxx.php?shk_cid=cs21
+#EXTINF:-1 tvg-id="银河频道" tvg-name="银河频道" tvg-logo="https://11.112114.xyz/logo/银河频道.png" group-title="日本综合",银河频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs29
+#EXTINF:-1 tvg-id="Space Shower TV" tvg-name="Space Shower TV" tvg-logo="https://11.112114.xyz/logo/Space Shower TV.png" group-title="日本综合",Space Shower TV
+https://ri.shinori.my.id/pxx.php?shk_cid=bs26
+#EXTINF:-1 tvg-id="日本音乐TV" tvg-name="日本音乐TV" tvg-logo="https://11.112114.xyz/logo/日本音乐TV.png" group-title="日本综合",日本音乐TV
+https://ri.shinori.my.id/pxx.php?shk_cid=cs06
+#EXTINF:-1 tvg-id="歌谣流行" tvg-name="歌谣流行" tvg-logo="https://11.112114.xyz/logo/歌谣流行.png" group-title="日本综合",歌谣流行
+https://ri.shinori.my.id/pxx.php?shk_cid=cs13
+#EXTINF:-1 tvg-id="MTV" tvg-name="MTV" tvg-logo="https://11.112114.xyz/logo/MTV.png" group-title="日本综合",MTV
+https://ri.shinori.my.id/pxx.php?shk_cid=cs18
+#EXTINF:-1 tvg-id="LaLa TV" tvg-name="LaLa TV" tvg-logo="https://11.112114.xyz/logo/LaLa TV.png" group-title="日本综合",LaLa TV
+https://ri.shinori.my.id/pxx.php?shk_cid=cs19
+#EXTINF:-1 tvg-id="宝冢天空舞台" tvg-name="宝冢天空舞台" tvg-logo="https://11.112114.xyz/logo/宝冢天空舞台.png" group-title="日本综合",宝冢天空舞台
+https://ri.shinori.my.id/pxx.php?shk_cid=cs28
+#EXTINF:-1 tvg-id="儿童站TV" tvg-name="儿童站TV" tvg-logo="https://11.112114.xyz/logo/儿童站TV.png" group-title="日本综合",儿童站TV
+https://ri.shinori.my.id/pxx.php?shk_cid=cs07
+#EXTINF:-1 tvg-id="卡通频道" tvg-name="卡通频道" tvg-logo="https://11.112114.xyz/logo/卡通频道.png" group-title="日本综合",卡通频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs25
+#EXTINF:-1 tvg-id="国家地理日本" tvg-name="国家地理日本" tvg-logo="https://11.112114.xyz/logo/国家地理日本.png" group-title="日本综合",国家地理日本
+https://ri.shinori.my.id/pxx.php?shk_cid=cs10
+#EXTINF:-1 tvg-id="迪士尼少儿" tvg-name="迪士尼少儿" tvg-logo="https://11.112114.xyz/logo/迪士尼少儿.png" group-title="日本综合",迪士尼少儿
+https://ri.shinori.my.id/pxx.php?shk_cid=cs23
+#EXTINF:-1 tvg-id="探索频道" tvg-name="探索频道" tvg-logo="https://11.112114.xyz/logo/探索频道.png" group-title="日本综合",探索频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs08
+#EXTINF:-1 tvg-id="动物星球" tvg-name="动物星球" tvg-logo="https://11.112114.xyz/logo/动物星球.png" group-title="日本综合",动物星球
+https://ri.shinori.my.id/pxx.php?shk_cid=cs24
+#EXTINF:-1 tvg-id="历史频道" tvg-name="历史频道" tvg-logo="https://11.112114.xyz/logo/历史频道.png" group-title="日本综合",历史频道
+https://ri.shinori.my.id/pxx.php?shk_cid=cs09
+#EXTINF:-1 tvg-id="CNNj" tvg-name="CNNj" tvg-logo="https://11.112114.xyz/logo/CNNj.png" group-title="日本综合",CNNj
+https://ri.shinori.my.id/pxx.php?shk_cid=cs16
+#EXTINF:-1 tvg-id="BBC新闻" tvg-name="BBC新闻" tvg-logo="https://11.112114.xyz/logo/BBC新闻.png" group-title="日本综合",BBC新闻
+https://ri.shinori.my.id/pxx.php?shk_cid=cs15
+#EXTINF:-1 tvg-id="TBS新闻" tvg-name="TBS新闻" tvg-logo="https://11.112114.xyz/logo/TBS新闻.png" group-title="日本综合",TBS新闻
+https://ri.shinori.my.id/pxx.php?shk_cid=cs11
+
